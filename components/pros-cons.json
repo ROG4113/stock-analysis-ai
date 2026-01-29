@@ -1,0 +1,90 @@
+{
+  "pros": [
+    {
+      "key": "returnOnEquity",
+      "condition": ">",
+      "value": 1.0,
+      "text": "Exceptional return on equity"
+    },
+    {
+      "key": "returnOnCapitalEmployed",
+      "condition": ">",
+      "value": 0.2,
+      "text": "Efficient capital deployment"
+    },
+    {
+      "key": "incomeQuality",
+      "condition": ">",
+      "value": 1.1,
+      "text": "Earnings backed by strong cash flows"
+    },
+    {
+      "key": "cashConversionCycle",
+      "condition": "<",
+      "value": 0,
+      "text": "Efficient working capital cycle"
+    },
+    {
+      "key": "yield",
+      "condition": ">",
+      "value": 0.015,
+      "text": "Healthy dividend yield"
+    }
+  ],
+  "cons": [
+    {
+      "key": "pe_ratio",
+      "condition": ">",
+      "value": 40,
+      "text": "Valuation may be stretched"
+    },
+    {
+      "key": "stockBasedCompensationToRevenue",
+      "condition": ">",
+      "value": 0.05,
+      "text": "High shareholder dilution risk"
+    },
+    {
+      "key": "capexToOperatingCashFlow",
+      "condition": ">",
+      "value": 0.5,
+      "text": "Heavy reinvestment affecting cash flow"
+    },
+    {
+      "key": "currentRatio",
+      "condition": "<",
+      "value": 1.0,
+      "text": "Potential short-term liquidity risk"
+    },
+    {
+      "key": "daysOfSalesOutstanding",
+      "condition": ">",
+      "value": 90,
+      "text": "Slow customer collections"
+    },
+    {
+      "key": "netDebtToEBITDA",
+      "condition": ">",
+      "value": 2,
+      "text": "High debt relative to earnings"
+    },
+    {
+      "key": "returnOnAssets",
+      "condition": "<",
+      "value": 0.1,
+      "text": "Inefficient use of company assets"
+    },
+    {
+      "key": "freeCashFlowToEquity",
+      "condition": "<",
+      "value": 0,
+      "text": "Negative free cash flow to equity"
+    },
+    {
+      "key": "grahamNetNet",
+      "condition": "<",
+      "value": 0,
+      "text": "Trading below liquidation value"
+    }
+  ]
+}
